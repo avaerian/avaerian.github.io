@@ -1,0 +1,102 @@
+<nav>
+    <div class="nav-center">
+
+        <div class="nav-section">
+            <a href="/"><h3>Gabriel Simon</h3></a>
+        </div>
+                
+        <div class="nav-section nav-left">
+            <ul class="nav-btn-list">
+                <li class="nav-btn"><a href="#">Index</a></li>
+                <li class="nav-btn"><a href="#">Portfolio</a></li>
+                <li class="nav-btn"><a href="#">Blog</a></li>
+                <li class="nav-btn"><a href="#">Notes</a></li>
+                <li class="nav-btn"><a href="#">For Me</a></li>
+            </ul>
+        </div>
+                
+        <div class="nav-section">
+
+        </div>
+    </div>
+</nav>
+
+<style>
+    nav {
+        position: sticky;
+        /* display: flex; */
+        display: none;
+        flex-direction: row;
+        height: fit-content;
+        min-height: 40px;
+        padding: 10px;
+        /* background: red; */
+        /* font-family: "IBM Plex Sans", sans-serif; */
+        /* font-size: 15px; */
+        /* font-family: "Rosarivo", sans-serif; */
+        font-family: "Ubuntu";
+        font-size: 18px;
+        /* font-family: IBM Plex Mono,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace; */
+    }
+
+    .nav-center {
+        position: relative;
+        display: flex;
+        flex-flow: row balance nowrap;
+        align-items: center;
+        align-self: center;
+        align-content: center;
+    }
+
+    .nav-section {
+        align-items: center;
+        align-self: center;
+        align-content: center;
+        padding: 0 20px;
+    }
+
+    /* TO DELETE */
+    .nav-div {
+        width: 2px;
+        height: 20px;
+        background: gray;
+    }
+    /* TO DELETE */
+
+    .nav-section:first-of-type {
+        padding-left: 0;
+    }
+
+    .nav-section:last-of-type {
+        padding-right: 0;
+    }
+    
+    .nav-section > * {
+        margin: 0;
+    }
+
+    .nav-section > ul {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+    }
+
+    .nav-btn {
+        display:inline-block;
+        background: yellow;
+        padding: 7px 10px;
+        margin: 0 8px;
+    }
+
+    .nav-btn:first-of-type {
+        margin-left: 0;
+    }
+
+    .nav-btn:last-of-type {
+        margin-right: 0;
+    }
+
+    .nav-btn > * {
+        text-decoration: none;
+    }
+</style>
